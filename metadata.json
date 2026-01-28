@@ -1,0 +1,7 @@
+{
+  "name": " GADM - Gestion d'Achats de Domaines de Maluku",
+  "description": "Une plateforme innovante facilitant l'acquisition de terrains dans la commune de Maluku à Kinshasa, intégrant des paiements Mobile Money sécurisés et un catalogue dynamique pour la diaspora et les résidents locaux.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
